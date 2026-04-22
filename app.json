@@ -23,18 +23,14 @@
         "backgroundColor": "#198754"
       },
       "package": "com.aaa.appliancemanager",
-      "versionCode": 1,
-      "permissions": []
-    },
-    "web": {
-      "favicon": "./assets/favicon.png"
+      "versionCode": 1
     },
     "plugins": [
       "expo-secure-store"
     ],
     "extra": {
       "eas": {
-        "projectId": "your-eas-project-id-here"
+        "projectId": "REPLACE_WITH_YOUR_PROJECT_ID"
       }
     }
   }
